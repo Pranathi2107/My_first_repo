@@ -1,2 +1,1 @@
-" I am learning git and github" 
-This content is added to the main branch.
+This is the main branch version
